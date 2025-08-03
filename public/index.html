@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revolt Motors Voice Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-car"></i>
+                <h1>Revolt Motors</h1>
+            </div>
+            <p class="subtitle">Voice Assistant</p>
+        </header>
+
+        <main class="main-content">
+            <div class="chat-container">
+                <div class="chat-messages" id="chatMessages">
+                    <!-- Messages will be added here -->
+                </div>
+                
+                <div class="input-section">
+                    <div class="voice-controls">
+                        <button id="startBtn" class="btn btn-primary">
+                            <i class="fas fa-microphone"></i>
+                            Start Voice Chat
+                        </button>
+                        <button id="stopBtn" class="btn btn-secondary" style="display: none;">
+                            <i class="fas fa-stop"></i>
+                            Stop Voice Chat
+                        </button>
+                        <button id="interruptBtn" class="btn btn-warning" style="display: none;">
+                            <i class="fas fa-hand-paper"></i>
+                            Interrupt
+                        </button>
+                    </div>
+                    
+                    <div class="text-input">
+                        <input type="text" id="textInput" placeholder="Or type your message here..." disabled>
+                        <button id="sendBtn" class="btn btn-primary" disabled>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="status-indicator">
+                <div id="statusDot" class="status-dot"></div>
+                <span id="statusText">Ready to start</span>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Powered by Gemini Live API</p>
+        </footer>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html> 
